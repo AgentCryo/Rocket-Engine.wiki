@@ -1,4 +1,4 @@
-# 🚀 Rocket Engine Wiki
+# Rocket Engine Wiki
 
 Welcome to the official documentation for **Rocket Engine**, a lightweight game engine built on libraries.
 These are the currently available libraries for Rocket Engine:
