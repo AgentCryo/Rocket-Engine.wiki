@@ -8,7 +8,7 @@ These are the currently available libraries for Rocket Engine:
 
 ## Quick Links
 - [Getting Started](./Getting-Started)
-- [RCS: Entity Component System](./RCS)
+- [RCS: Core & Entity Component System](./RCS)
 - [RERL: Rendering Library](./RERL)
 - [Creating Components](./Creating-Components)
 - [Examples](./Examples)
