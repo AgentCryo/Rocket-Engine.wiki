@@ -1,5 +1,3 @@
-# RERL API Documentation
-
 ## MeshRenderer
 
 ### `BuildMeshBuffers(bool rebuild)`
