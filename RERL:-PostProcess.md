@@ -77,9 +77,3 @@ Registers a uniform that updates automatically every frame.
 
 ## `void ApplyAutoUniforms()`
 Updates all auto‑uniforms by calling their getter functions.
-
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
