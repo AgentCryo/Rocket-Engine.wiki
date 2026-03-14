@@ -25,19 +25,10 @@ This class loads shader files, compiles them, links them, and lets you send valu
 ## `void Use()`
 Makes this shader the active shader so OpenGL uses it.
 
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
-
 ---
 
 ## `int GetHandle()`
 Gets the OpenGL program ID for this shader.
-
-**Parameters:**  
-None  
 
 **Returns:**  
 The integer ID OpenGL uses to refer to this shader.  
@@ -87,9 +78,3 @@ Registers a uniform that updates automatically every frame.
 
 ## `void ApplyAutoUniforms()`
 Updates all auto‑uniforms by calling their getter functions and sending the values to the shader.
-
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
