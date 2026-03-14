@@ -1,14 +1,14 @@
 # RERL_Core
 #### Updated for v0.1.0
 
-The core rendering system for the Rocket Engine Rendering Layer (RERL).  
-It manages shaders, renderables, batching, the G‑Buffer, post‑processing, and the main render loop.
+RERL_Core is the main rendering system for the Rocket Engine Rendering Layer.  
+It manages shaders, renderables, batching, the G‑Buffer, post‑processing passes, and the main render loop.
 
 ---
 
 # Structs
 
-These structs are part of RERL_Core and do not have their own pages.
+These structs belong to RERL_Core and do not have their own pages.
 
 ---
 
@@ -76,7 +76,7 @@ A deferred rendering buffer containing color, normal, and depth textures.
 | `int` | `GetNormal()` | Gets the normal texture handle. |
 | `int` | `GetDepth()` | Gets the depth texture handle. |
 | `int` | `GetFBO()` | Gets the framebuffer handle. |
-| `void` | [`Clear()`](#void-clears) | Clears all attachments. |
+| `void` | [`Clear()`](#void-clear) | Clears all attachments. |
 
 ### Constructor
 #### `GBuffer(Vector2i screenSize)`
@@ -101,8 +101,8 @@ Nothing
 | `void` | [`RenderFrame(FrameEventArgs)`](#void-renderframeframeeventargs-args) | Renders a single frame. |
 | `void` | [`RegisterRenderable(MeshRenderer)`](#void-registerrenderablemeshrenderer-renderable) | Adds a renderable to the system. |
 | `void` | [`UnregisterRenderable(MeshRenderer)`](#void-unregisterrenderablemeshrenderer-renderable) | Removes a renderable. |
-| `void` | [`RegisterPostProcess(PostProcess)`](#void-registerpostprocesspostprocess-postprocess) | Adds a post‑processing effect. |
-| `void` | [`UnregisterPostProcess(PostProcess)`](#void-unregisterpostprocesspostprocess-postprocess) | Removes a post‑processing effect. |
+| `void` | [`RegisterPostProcess(PostProcess)`](#void-registerpostprocesspostprocess-postprocess) | Adds a post‑processing shader pass. |
+| `void` | [`UnregisterPostProcess(PostProcess)`](#void-unregisterpostprocesspostprocess-postprocess) | Removes a post‑processing shader pass. |
 | `void` | [`RegisterShader(Shader)`](#void-registershadershader-shader) | Registers a shader. |
 | `void` | [`UnregisterShader(Shader)`](#void-unregistershadershader-shader) | Removes a shader. |
 
@@ -161,7 +161,7 @@ Renders a single frame.
 Steps performed:
 1. Clears buffers  
 2. Renders all meshes grouped by shader  
-3. Applies post‑processing effects  
+3. Runs all post‑processing shader passes  
 4. Swaps the window buffers  
 
 **Parameters:**  
@@ -195,10 +195,10 @@ Nothing
 ---
 
 ## `void RegisterPostProcess(PostProcess postProcess)`
-Adds a post‑processing effect to the pipeline.
+Adds a post‑processing shader pass to the pipeline.
 
 **Parameters:**  
-- `postProcess` — The effect to add  
+- `postProcess` — The post‑processing shader  
 
 **Returns:**  
 Nothing  
@@ -206,10 +206,10 @@ Nothing
 ---
 
 ## `void UnregisterPostProcess(PostProcess postProcess)`
-Removes a post‑processing effect.
+Removes a post‑processing shader pass.
 
 **Parameters:**  
-- `postProcess` — The post process shader to remove  
+- `postProcess` — The post‑processing shader  
 
 **Returns:**  
 Nothing  
