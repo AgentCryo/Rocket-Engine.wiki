@@ -15,15 +15,15 @@ A built‑in component that provides position, rotation, scale, hierarchical par
 | `Transform?` | [`Parent`](#transform-parent) | The parent transform, or `null` if root. |
 | `List<Transform>` | [`Children`](#listtransform-children) | The list of child transforms. |
 | `Transform` | [`Identity`](#transform-identity) | A default transform with zero position/rotation and scale one. |
-| `Transform` | [`SetPosition\(Vector3\)`](#transform-setpositionvector3-position) | Sets the local position. |
-| `Transform` | [`SetRotation\(Vector3\)`](#transform-setrotationvector3-rotation) | Sets the local rotation. |
-| `Transform` | [`SetScale\(Vector3\)`](#transform-setscalevector3-scale) | Sets the local scale. |
+| `Transform` | [`SetPosition(Vector3)`](#transform-setpositionvector3-position) | Sets the local position. |
+| `Transform` | [`SetRotation(Vector3)`](#transform-setrotationvector3-rotation) | Sets the local rotation. |
+| `Transform` | [`SetScale(Vector3)`](#transform-setscalevector3-scale) | Sets the local scale. |
 | `Vector3` | [`Forward`](#vector3-forward) | The forward direction of the transform. |
-| `Transform` | [`AddChild\(Transform\)`](#transform-addchildtransform-child) | Adds a child transform. |
+| `Transform` | [`AddChild(Transform)`](#transform-addchildtransform-child) | Adds a child transform. |
 | `Matrix4` | [`LocalMatrix`](#matrix4-localmatrix) | The local transformation matrix. |
 | `Matrix4` | [`WorldMatrix`](#matrix4-worldmatrix) | The world transformation matrix. |
 | `void` | [`Load()`](#void-load) | Called when the component is initialized. |
-| `void` | [`Update\(float-deltaTime\)`](#void-updatefloat-deltatime) | Called every frame. |
+| `void` | [`Update(float)`](#void-updatefloat-deltatime) | Called every frame. |
 | `void` | [`OnAdd()`](#void-onadd) | Called when the component is added to an entity. |
 
 ---
