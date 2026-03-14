@@ -1,4 +1,5 @@
-# IComponent <sub>_Updated for v0.1.0_</sub>
+# IComponent
+#### Updated for v0.1.0
 
 Defines the base behavior for all components in the Rocket Component System (RCS).  
 Every component attached to an `Entity` must implement this interface.
