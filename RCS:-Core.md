@@ -1,28 +1,29 @@
 # RCS_Core
 #### Updated for v0.1.0
 
-Static class for managing scenes and the active scene.
+Static class responsible for managing scenes, entities, and the active scene within the Rocket Component System (RCS).
 
 ---
 
 ## Members
 
-| Member | Description |
-|--------|-------------|
-| [`Scene GetActiveScene()`](#scene-getactivescene) | Returns the active scene. |
-| [`void SetActiveScene(string name)`](#void-setactivescenestring-name) | Sets the active scene. |
-| [`void AddScene(Scene scene)`](#void-addscenescene-scene) | Adds a scene. |
-| [`void RemoveScene(Scene scene)`](#void-removescenescene-scene) | Removes a scene by instance. |
-| [`void RemoveScene(string name)`](#void-removescenestring-name) | Removes a scene by name. |
-| [`void LoadActiveScene()`](#void-loadactivescene) | Loads the active scene. |
-| [`void UpdateActiveScene(double deltaTime)`](#void-updateactivescenedouble-deltatime) | Updates the active scene. |
+| Return Type | Member | Description |
+|-------------|--------|-------------|
+| `Scene` | [`Scene`](RCS%3A-Scene) | The Scene class used by the engine. |
+| `Scene` | [`GetActiveScene()`](#scene-getactivescene) | Returns the currently active scene. |
+| `void` | [`SetActiveScene(string name)`](#void-setactivescenestring-name) | Sets the active scene by name. |
+| `void` | [`AddScene(Scene scene)`](#void-addscenescene-scene) | Adds a scene to the engine. |
+| `void` | [`RemoveScene(Scene scene)`](#void-removescenescene-scene) | Removes a scene by instance. |
+| `void` | [`RemoveScene(string name)`](#void-removescenestring-name) | Removes a scene by name. |
+| `void` | [`LoadActiveScene()`](#void-loadactivescene) | Calls `Load()` on the active scene. |
+| `void` | [`UpdateActiveScene(double deltaTime)`](#void-updateactivescenedouble-deltatime) | Updates the active scene. |
 
 ---
 
 # Methods
 
 ## `Scene GetActiveScene()`
-Returns the active scene.
+Returns the currently active scene.
 
 **Exceptions**
 - Thrown if no active scene is set.
@@ -30,10 +31,10 @@ Returns the active scene.
 ---
 
 ## `void SetActiveScene(string name)`
-Sets the active scene.
+Sets the active scene by name.
 
 **Parameters**
-- `name` — The scene name.
+- `name` — The name of the scene to activate.
 
 **Exceptions**
 - Thrown if the scene does not exist.
@@ -63,7 +64,7 @@ Removes a scene by instance.
 Removes a scene by name.
 
 **Parameters**
-- `name` — The scene name.
+- `name` — The name of the scene to remove.
 
 **Exceptions**
 - Thrown if the scene does not exist.
@@ -71,7 +72,7 @@ Removes a scene by name.
 ---
 
 ## `void LoadActiveScene()`
-Loads the active scene.
+Calls `Load()` on the active scene.
 
 **Exceptions**
 - Thrown if no active scene is set.
@@ -82,7 +83,7 @@ Loads the active scene.
 Updates the active scene.
 
 **Parameters**
-- `deltaTime` — Time elapsed since last update.
+- `deltaTime` — Time elapsed since the last update.
 
 **Exceptions**
 - Thrown if no active scene is set.
