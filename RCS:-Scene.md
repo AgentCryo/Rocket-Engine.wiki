@@ -97,7 +97,10 @@ Attempts to retrieve an entity.
 
 ## `Entity GetEntity(string name)`
 
-**Returns:**<br> The entity's name.
+**Parameters:**
+- `name` — the name of the entity you want to get.
+
+**Returns:**<br> Entity instance by name.
 
 **Exceptions**
 - Thrown if the entity does not exist.
