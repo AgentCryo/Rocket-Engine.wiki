@@ -8,9 +8,9 @@ Use the table below to navigate the RCS API.
 
 ## Classes
 
-| Class | Description |
+| Page | Description |
 |-------|-------------|
-| [Scene](RCS---Scene) | Represents a scene containing entities and providing update/load behavior. |
-| [RCS_Core](RCS---RCS_Core) | Global manager for scenes and the active scene. |
+| [RCS ‐ Scene](RCS-%E2%80%90-Scene) | Documentation for the `Scene` class. |
+| [RCS ‐ Core](RCS-%E2%80%90-Core) | Documentation for the `RCS_Core`
 
 ---
