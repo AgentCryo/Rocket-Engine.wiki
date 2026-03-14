@@ -22,7 +22,7 @@ A built‑in component that provides position, rotation, scale, hierarchical par
 | `Transform` | [`AddChild(Transform)`](#transform-addchildtransform-child) | Adds a child transform. |
 | `Matrix4` | [`LocalMatrix`](#matrix4-localmatrix) | The local transformation matrix. |
 | `Matrix4` | [`WorldMatrix`](#matrix4-worldmatrix) | The world transformation matrix. |
-| `void` | [`Load()`](#void-load) | Called when the component is initialized. |
+| `void` | [`Load()`](#void-load) | Called when the scene is loaded. |
 | `void` | [`Update(float)`](#void-updatefloat-deltatime) | Called every frame. |
 | `void` | [`OnAdd()`](#void-onadd) | Called when the component is added to an entity. |
 
@@ -103,7 +103,7 @@ The world transformation matrix, including parent transforms.
 ---
 
 ## `void Load()`
-Called when the component is first initialized.
+Called when the scene is loaded.
 
 ---
 
