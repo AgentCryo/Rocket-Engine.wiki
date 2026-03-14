@@ -98,7 +98,7 @@ Attempts to retrieve an entity.
 ## `Entity GetEntity(string name)`
 
 **Parameters:**
-- `name` — the name of the entity you want to get.
+- `name` — The name of the entity.
 
 **Returns:**<br> Entity instance by name.
 
