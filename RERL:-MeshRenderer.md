@@ -64,9 +64,6 @@ The same `MeshRenderer` for chaining.
 ## `RERL_Core.Mesh? GetMesh()`
 Gets the attached mesh.
 
-**Parameters:**  
-None  
-
 **Returns:**  
 The mesh, or null if none is attached.  
 
@@ -74,9 +71,6 @@ The mesh, or null if none is attached.
 
 ## `Shader? GetShader()`
 Gets the attached shader.
-
-**Parameters:**  
-None  
 
 **Returns:**  
 The shader, or null if none is attached.  
@@ -101,19 +95,10 @@ Renders the mesh using the attached shader and the entity’s Transform.
 **Parameters:**  
 - `instanceCount` — Number of instances to draw  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void DisposeBuffers()`
 Deletes the VAO, VBO, and IBO.
-
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
 
 ---
 
@@ -121,22 +106,10 @@ Nothing
 Called when the component is added to an entity.  
 If `AutoRegister` is true, the renderer is registered with RERL_Core.
 
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void Load()`
 Component load callback.
-
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
 
 ---
 
@@ -146,6 +119,3 @@ Component update callback.
 
 **Parameters:**  
 - `deltaTime` — Time since last frame  
-
-**Returns:**  
-Nothing  
