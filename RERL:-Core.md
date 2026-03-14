@@ -31,9 +31,6 @@ Creates a new vertex.
 - `normal` — Vertex normal  
 - `uv` — Texture coordinates  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## Mesh
@@ -52,9 +49,6 @@ Creates a new mesh.
 **Parameters:**  
 - `vertices` — Array of vertex data  
 - `indices` — Array of index values  
-
-**Returns:**  
-Nothing  
 
 ---
 
@@ -85,9 +79,6 @@ Creates a new G‑Buffer sized to the screen.
 **Parameters:**  
 - `screenSize` — Width and height of the buffer  
 
-**Returns:**  
-Nothing  
-
 ---
 
 # Members
@@ -113,9 +104,6 @@ Nothing
 ## `Shader GetDefaultShader()`
 Gets the default shader created during initialization.
 
-**Parameters:**  
-None  
-
 **Returns:**  
 The default `Shader` instance.  
 
@@ -125,10 +113,7 @@ The default `Shader` instance.
 Sets the active camera used for rendering.
 
 **Parameters:**  
-- `camera` — The camera to use  
-
-**Returns:**  
-Nothing  
+- `camera` — The camera to use    
 
 ---
 
@@ -138,20 +123,11 @@ Sets the game window used for buffer creation and swapping.
 **Parameters:**  
 - `window` — The OpenTK game window  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void Load()`
 Initializes the rendering system.  
 Loads the default shader, sets up automatic uniforms, creates the G‑Buffer, and configures OpenGL state.
-
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
 
 ---
 
@@ -167,9 +143,6 @@ Steps performed:
 **Parameters:**  
 - `args` — Frame timing information  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void RegisterRenderable(MeshRenderer renderable)`
@@ -177,9 +150,6 @@ Adds a renderable to the rendering system and batches it by shader.
 
 **Parameters:**  
 - `renderable` — The mesh renderer to add  
-
-**Returns:**  
-Nothing  
 
 ---
 
@@ -189,9 +159,6 @@ Removes a renderable from the system.
 **Parameters:**  
 - `renderable` — The mesh renderer to remove  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void RegisterPostProcess(PostProcess postProcess)`
@@ -199,9 +166,6 @@ Adds a post‑processing shader pass to the pipeline.
 
 **Parameters:**  
 - `postProcess` — The post‑processing shader  
-
-**Returns:**  
-Nothing  
 
 ---
 
@@ -211,9 +175,6 @@ Removes a post‑processing shader pass.
 **Parameters:**  
 - `postProcess` — The post‑processing shader  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void RegisterShader(Shader shader)`
@@ -222,9 +183,6 @@ Registers a shader and assigns automatic uniforms (`uView`, `uProjection`).
 **Parameters:**  
 - `shader` — The shader to register  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void UnregisterShader(Shader shader)`
@@ -232,6 +190,3 @@ Removes a shader from the system.
 
 **Parameters:**  
 - `shader` — The shader to remove  
-
-**Returns:**  
-Nothing  
