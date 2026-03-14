@@ -1,18 +1,28 @@
 # RCS (Rocket Component System)
 
-The Rocket Component System (RCS) provides scene management, entity organization, and component retrieval for the Rocket Engine.
+The Rocket Component System (RCS) provides scene management, entity organization, and component behavior through a flexible component‑based architecture.
 
-Use the table below to navigate the RCS API.
+Use the tables below to navigate the RCS API.
 
 ---
 
-## Classes
+## Core Classes
 
 | Page | Description |
 |-------|-------------|
-| [RCS_Core](RCS%3A-Core) | The central manager for scenes, and global RCS operations. |
+| [RCS_Core](RCS%3A-Core) | The central manager for scenes and global RCS operations. |
 | [Scene](RCS%3A-Scene) | Represents a collection of entities and controls their loading and updating. |
 | [Entity](RCS%3A-Entity) | A container object that holds components and defines behavior through them. |
+| [IComponent](RCS%3A-IComponent) | The base interface implemented by all components in the RCS system. |
 
+---
+
+## Built‑In Components
+
+These are pre‑prepared components included with RCS.
+
+| Component | Page | Description |
+|-----------|-------|-------------|
+| `Transform` | [Transform](RCS%3A-Transform) | Provides position, rotation, scale, hierarchy, and world/local matrix calculations. |
 
 ---
