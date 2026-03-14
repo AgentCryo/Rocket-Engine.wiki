@@ -27,7 +27,7 @@ Static class responsible for managing scenes, entities, and the active scene wit
 **Exceptions**
 - Thrown if no active scene is set.
 
-**Returns:** 
+**Returns:**<br>
 The currently active scene.
 
 ---
