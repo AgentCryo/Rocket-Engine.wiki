@@ -34,8 +34,7 @@ Adds an existing component instance to the entity.
 **Parameters**
 - `component` — The component to add.
 
-**Returns**
-- The current `Entity` instance.
+**Returns:**<br>The current `Entity` instance.
 
 ---
 
@@ -45,16 +44,14 @@ Creates and adds a new component of type `T`.
 **Type Parameters**
 - `T` — Must implement `IComponent` and have a parameterless constructor.
 
-**Returns**
-- The current `Entity` instance.
+**Returns:**<br>The current `Entity` instance.
 
 ---
 
 ## `T GetComponent<T>()`
 Gets a component of type `T`.
 
-**Returns**
-- The component instance.
+**Returns:**<br>The component instance.
 
 **Exceptions**
 - Thrown if the component does not exist.
@@ -64,8 +61,7 @@ Gets a component of type `T`.
 ## `bool TryGetComponent<T>(out T component)`
 Attempts to retrieve a component of type `T`.
 
-**Returns**
-- `true` if found, otherwise `false`.
+**Returns:**<br>`true` if found, otherwise `false`.
 
 ---
 
