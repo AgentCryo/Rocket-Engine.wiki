@@ -1,4 +1,5 @@
-# Entity <sub>_Updated for v0.1.0_</sub>
+# Entity
+#### Updated for v0.1.0
 
 Represents an object in the RCS system that can contain and manage components.
 
