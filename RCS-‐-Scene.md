@@ -6,25 +6,27 @@ Represents a scene containing entities and providing update/load behavior.
 
 ## Members
 
-| Member | Description |
-|--------|-------------|
-| [`Scene(string name)`](#scenestring-name) | Creates a new scene. |
-| [`string GetName()`](#string-getname) | Returns the scene name. |
-| [`Scene AddEntity(Entity entity)`](#scene-addentityentity-entity) | Adds an entity to the scene. |
-| [`void RemoveEntity(Entity entity)`](#void-removeentityentity-entity) | Removes an entity by instance. |
-| [`void RemoveEntity(string name)`](#void-removeentitystring-name) | Removes an entity by name. |
-| [`void RemoveAllEntities()`](#void-removeallentities) | Removes all entities. |
-| [`void GetEntity(string name, out Entity entity)`](#void-getentitystring-name-out-entity-entity) | Retrieves an entity (out parameter). |
-| [`Entity GetEntity(string name)`](#entity-getentitystring-name) | Retrieves an entity by name. |
-| [`T GetComponentFromEntity<T>(string name)`](#t-getcomponentfromentitytstring-name) | Gets a component from an entity. |
-| [`void Load()`](#void-load) | Calls `Load()` on all entities. |
-| [`void Update(double deltaTime)`](#void-updatedouble-deltatime) | Updates all entities. |
+| Return Type | Member | Description |
+|-------------|--------|-------------|
+| `void` | [`Scene(string name)`](#scenestring-name) | Creates a new scene. |
+| `string` | [`GetName()`](#string-getname) | Returns the scene name. |
+| `Scene` | [`AddEntity(Entity entity)`](#scene-addentityentity-entity) | Adds an entity to the scene. |
+| `void` | [`RemoveEntity(Entity entity)`](#void-removeentityentity-entity) | Removes an entity by instance. |
+| `void` | [`RemoveEntity(string name)`](#void-removeentitystring-name) | Removes an entity by name. |
+| `void` | [`RemoveAllEntities()`](#void-removeallentities) | Removes all entities. |
+| `void` | [`GetEntity(string name, out Entity entity)`](#void-getentitystring-name-out-entity-entity) | Retrieves an entity (out parameter). |
+| `Entity` | [`GetEntity(string name)`](#entity-getentitystring-name) | Retrieves an entity by name. |
+| `T` | [`GetComponentFromEntity<T>(string name)`](#t-getcomponentfromentitytstring-name) | Gets a component from an entity. |
+| `void` | [`Load()`](#void-load) | Calls `Load()` on all entities. |
+| `void` | [`Update(double deltaTime)`](#void-updatedouble-deltatime) | Updates all entities. |
 
 ---
 
 # Constructor
 
 ## `Scene(string name)`
+**Return Type:** `void`
+
 Creates a new scene.
 
 **Parameter**
@@ -35,18 +37,19 @@ Creates a new scene.
 # Methods
 
 ## `string GetName()`
+**Return Type:** `string`
+
 Returns the scene name.
 
 ---
 
 ## `Scene AddEntity(Entity entity)`
+**Return Type:** `Scene`
+
 Adds an entity to the scene.
 
 **Parameters**
 - `entity` — The entity to add.
-
-**Returns**
-- The current `Scene` instance.
 
 **Exceptions**
 - Thrown if an entity with the same name already exists.
@@ -54,6 +57,8 @@ Adds an entity to the scene.
 ---
 
 ## `void RemoveEntity(Entity entity)`
+**Return Type:** `void`
+
 Removes an entity by instance.
 
 **Exceptions**
@@ -62,6 +67,8 @@ Removes an entity by instance.
 ---
 
 ## `void RemoveEntity(string name)`
+**Return Type:** `void`
+
 Removes an entity by name.
 
 **Parameters**
@@ -73,11 +80,15 @@ Removes an entity by name.
 ---
 
 ## `void RemoveAllEntities()`
+**Return Type:** `void`
+
 Removes all entities from the scene.
 
 ---
 
 ## `void GetEntity(string name, out Entity entity)`
+**Return Type:** `void`
+
 Attempts to retrieve an entity.
 
 **Parameters**
@@ -90,6 +101,8 @@ Attempts to retrieve an entity.
 ---
 
 ## `Entity GetEntity(string name)`
+**Return Type:** `Entity`
+
 Retrieves an entity by name.
 
 **Returns**
@@ -101,6 +114,8 @@ Retrieves an entity by name.
 ---
 
 ## `T GetComponentFromEntity<T>(string name)`
+**Return Type:** `T`
+
 Retrieves a component of type `T` from an entity.
 
 **Type Parameters**
@@ -112,11 +127,15 @@ Retrieves a component of type `T` from an entity.
 ---
 
 ## `void Load()`
+**Return Type:** `void`
+
 Calls `Load()` on all entities in the scene.
 
 ---
 
 ## `void Update(double deltaTime)`
+**Return Type:** `void`
+
 Updates all entities in the scene.
 
 **Parameters**
