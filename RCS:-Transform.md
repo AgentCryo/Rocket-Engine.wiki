@@ -10,13 +10,13 @@ A built‑in component that provides position, rotation, scale, hierarchical par
 |-------------|--------|-------------|
 | `Entity` | [`Owner`](#entity-owner) | The entity that owns this component. |
 | `Vector3` | [`Position`](#vector3-position) | The local position of the transform. |
-| `Vector3` | [`Rotation`](#vector3-rotation) | The local rotation of the transform, in degrees. |
+| `Vector3` | [`Rotation`](#vector3-rotation) | The local rotation of the transform, in Euler degrees. |
 | `Vector3` | [`Scale`](#vector3-scale) | The local scale of the transform. |
 | `Transform?` | [`Parent`](#transform-parent) | The parent transform, or `null` if root. |
 | `List<Transform>` | [`Children`](#listtransform-children) | The list of child transforms. |
 | `Transform` | [`Identity`](#transform-identity) | A default transform with zero position/rotation and scale one. |
 | `Transform` | [`SetPosition(Vector3)`](#transform-setpositionvector3-position) | Sets the local position. |
-| `Transform` | [`SetRotation(Vector3)`](#transform-setrotationvector3-rotation) | Sets the local rotation. |
+| `Transform` | [`SetRotation(Vector3)`](#transform-setrotationvector3-rotation) | Sets the local rotation, in Euler degrees. |
 | `Transform` | [`SetScale(Vector3)`](#transform-setscalevector3-scale) | Sets the local scale. |
 | `Vector3` | [`Forward`](#vector3-forward) | The forward direction of the transform. |
 | `Transform` | [`AddChild(Transform)`](#transform-addchildtransform-child) | Adds a child transform. |
