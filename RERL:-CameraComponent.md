@@ -29,9 +29,6 @@ This is how you attach a camera to an entity in the Rocket Engine.
 ## `Camera GetCamera()`
 Gets the internal RERL camera used for rendering.
 
-**Parameters:**  
-None  
-
 **Returns:**  
 The `Camera` instance.  
 
@@ -45,10 +42,6 @@ Sets the projection matrix using a **vertical** field of view.
 - `aspect` — Screen aspect ratio  
 - `near` — Near clipping plane  
 - `far` — Far clipping plane  
-
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void SetProjectionFovXInDegrees(float fovX, float aspect, float near, float far)`
@@ -59,9 +52,6 @@ Sets the projection matrix using a **horizontal** field of view.
 - `aspect` — Screen aspect ratio  
 - `near` — Near clipping plane  
 - `far` — Far clipping plane  
-
-**Returns:**  
-Nothing  
 
 ---
 
@@ -90,12 +80,6 @@ The same `CameraComponent` for chaining.
 ## `void Load()`
 Called when the component is added to an entity.
 
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void Update(float deltaTime)`
@@ -109,16 +93,7 @@ Steps:
 **Parameters:**  
 - `deltaTime` — Time since last frame  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void OnAdd()`
 Called when the component is attached to an entity.
-
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
