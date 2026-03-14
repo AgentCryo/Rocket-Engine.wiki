@@ -1,4 +1,5 @@
-# RCS_Core <sub>_Updated for v0.1.0_</sub>
+# RCS_Core
+#### Updated for v0.1.0
 
 Static class for managing scenes and the active scene.
 
