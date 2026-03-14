@@ -41,7 +41,7 @@ The local position of the transform.
 ---
 
 ## `Vector3 Rotation`
-The local rotation of the transform, in degrees.
+The local rotation of the transform, in Euler degrees.
 
 ---
 
