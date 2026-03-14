@@ -209,7 +209,7 @@ Nothing
 Removes a post‑processing effect.
 
 **Parameters:**  
-- `postProcess` — The effect to remove  
+- `postProcess` — The post process shader to remove  
 
 **Returns:**  
 Nothing  
