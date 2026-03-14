@@ -27,25 +27,62 @@ The **Rocket Engine Rendering Layer (RERL)** provides the low‑level rendering 
 
 # Structs
 
+---
+
 ## Vertex
-Represents a single vertex with position, normal, and UV.
+Represents a single vertex used in mesh geometry.
+
+### Fields
+| Type | Name | Description |
+|------|------|-------------|
+| `Vector3` | `Position` | The vertex position in 3D space. |
+| `Vector3` | `Normal` | The vertex normal vector. |
+| `Vector2` | `UV` | The UV texture coordinates. |
+
+### Constructor
+#### `Vertex(Vector3 position, Vector3 normal, Vector2 uv)`
+Creates a new vertex with position, normal, and UV.
 
 ---
 
 ## Mesh
-A mesh containing vertices and indices.
+A mesh containing vertices and indices used for rendering.
+
+### Fields
+| Type | Name | Description |
+|------|------|-------------|
+| `Vertex[]` | `Vertices` | The vertex array for the mesh. |
+| `uint[]` | `Indices` | The index buffer for the mesh. |
+
+### Constructor
+#### `Mesh(Vertex[] vertices, uint[] indices)`
+Creates a new mesh from vertex and index arrays.
 
 ---
 
 ## GBuffer
-A deferred rendering buffer containing:
+A deferred rendering buffer containing color, normal, and depth textures.
 
-- Color texture  
-- Normal texture  
-- Depth texture  
-- Framebuffer object  
+### Fields
+| Type | Name | Description |
+|------|------|-------------|
+| `int` | `Color` | The color texture attachment. |
+| `int` | `Normal` | The normal texture attachment. |
+| `int` | `Depth` | The depth texture attachment. |
+| `int` | `FBO` | The framebuffer object handle. |
 
-Used for geometry passes and post‑processing.
+### Methods
+| Return Type | Method | Description |
+|-------------|--------|-------------|
+| `int` | `GetColor()` | Returns the color texture handle. |
+| `int` | `GetNormal()` | Returns the normal texture handle. |
+| `int` | `GetDepth()` | Returns the depth texture handle. |
+| `int` | `GetFBO()` | Returns the framebuffer object handle. |
+| `void` | `Clear()` | Clears all G‑Buffer attachments. |
+
+### Constructor
+#### `GBuffer(Vector2i screenSize)`
+Creates a new G‑Buffer with color, normal, and depth attachments sized to the screen.
 
 ---
 
