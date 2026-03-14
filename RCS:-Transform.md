@@ -15,7 +15,7 @@ A built‑in component that provides position, rotation, scale, hierarchical par
 | `Transform?` | [`Parent`](#transform-parent) | The parent transform, or `null` if root. |
 | `List<Transform>` | [`Children`](#listtransform-children) | The list of child transforms. |
 | `Transform` | [`Identity`](#transform-identity) | A default transform with zero position/rotation and scale one. |
-| `Transform` | [`SetPosition(Vector3)`](#transform-setpositionvector3) | Sets the local position. |
+| `Transform` | [`SetPosition\(Vector3\)`](#transform-setpositionvector3-position) | Sets the local position. |
 | `Transform` | [`SetRotation(Vector3)`](#transform-setrotationvector3) | Sets the local rotation. |
 | `Transform` | [`SetScale(Vector3)`](#transform-setscalevector3) | Sets the local scale. |
 | `Vector3` | [`Forward`](#vector3-forward) | The forward direction of the transform. |
