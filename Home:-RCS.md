@@ -10,7 +10,7 @@ Use the table below to navigate the RCS API.
 
 | Page | Description |
 |-------|-------------|
-| [RCS ‐ Scene](RCS-%E2%80%90-Scene) | Documentation for the `Scene` class. |
-| [RCS ‐ Core](RCS-%E2%80%90-Core) | Documentation for the `RCS_Core`
+| [RCS](RCS-%E2%80%90-Scene) | Documentation for the `Scene` class. |
+| [RCS](RCS-%E2%80%90-Core) | Documentation for the `RCS_Core`
 
 ---
