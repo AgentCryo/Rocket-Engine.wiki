@@ -10,7 +10,7 @@ Every component attached to an `Entity` must implement this interface.
 | Return Type | Member | Description |
 |-------------|--------|-------------|
 | `Entity` | [`Owner`](#entity-owner) | The entity that owns this component. |
-| `void` | [`Load()`](#void-load) | Called when the component is initialized. |
+| `void` | [`Load()`](#void-load) | Called when the scene is loaded. |
 | `void` | [`Update(float deltaTime)`](#void-updatefloat-deltatime) | Called every frame. |
 | `void` | [`OnAdd()`](#void-onadd) | Called immediately after the component is added to an entity. |
 
@@ -27,7 +27,7 @@ Set automatically when the component is added to an entity.
 # Methods
 
 ## `void Load()`
-Called when the component is first loaded.  
+Called when the scene is first loaded.  
 Use this to initialize state, load resources, or set up references.
 
 ---
