@@ -1,4 +1,4 @@
-# Transform
+# Transform <sub>_Updated for v0.1.0_</sub>
 
 A built‑in component that provides position, rotation, scale, hierarchical parenting, and world/local matrix calculations.
 
