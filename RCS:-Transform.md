@@ -73,7 +73,7 @@ Sets the local position.
 ---
 
 ## `Transform SetRotation(Vector3 rotation)`
-Sets the local rotation.
+Sets the local rotation, in Euler degrees.
 
 ---
 
