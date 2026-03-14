@@ -24,11 +24,11 @@ Static class responsible for managing scenes, entities, and the active scene wit
 
 ## `Scene GetActiveScene()`
 
-**Exceptions**
-- Thrown if no active scene is set.
-
 **Returns:**<br>
 The currently active scene.
+
+**Exceptions**
+- Thrown if no active scene is set.
 
 ---
 
