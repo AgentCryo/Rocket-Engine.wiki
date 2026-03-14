@@ -25,9 +25,6 @@ It stores a view matrix (where the camera is looking) and a projection matrix (h
 ## `Matrix4 GetProjection()`
 Gets the current projection matrix.
 
-**Parameters:**  
-None  
-
 **Returns:**  
 The projection matrix used to convert 3D coordinates into screen space.
 
@@ -35,9 +32,6 @@ The projection matrix used to convert 3D coordinates into screen space.
 
 ## `Matrix4 GetView()`
 Gets the current view matrix.
-
-**Parameters:**  
-None  
 
 **Returns:**  
 The view matrix representing the camera’s position and orientation.
@@ -51,10 +45,7 @@ Sets the projection matrix using a **vertical** field of view (in degrees).
 - `fovY` — Vertical field of view in degrees  
 - `aspect` — Screen aspect ratio (width ÷ height)  
 - `near` — Near clipping plane  
-- `far` — Far clipping plane  
-
-**Returns:**  
-Nothing  
+- `far` — Far clipping plane   
 
 ---
 
@@ -68,19 +59,10 @@ The method converts FOV‑X to FOV‑Y internally.
 - `near` — Near clipping plane  
 - `far` — Far clipping plane  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void UpdateViewMatrix()`
 Recalculates the view matrix based on the camera’s position and rotation.
-
-**Parameters:**  
-None  
-
-**Returns:**  
-Nothing  
 
 ---
 
@@ -90,9 +72,6 @@ Sets the camera’s world position.
 **Parameters:**  
 - `position` — The new camera position  
 
-**Returns:**  
-Nothing  
-
 ---
 
 ## `void SetRotation(Quaternion rotation)`
@@ -100,6 +79,3 @@ Sets the camera’s rotation.
 
 **Parameters:**  
 - `rotation` — The new camera rotation  
-
-**Returns:**  
-Nothing  
