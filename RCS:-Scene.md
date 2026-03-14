@@ -25,8 +25,7 @@ Represents a scene containing entities and providing update/load behavior.
 
 # Constructor
 
-## `Scene(string name)`
-**Return Type:** `void`
+## `void Scene(string name)`
 
 Creates a new scene.
 
@@ -38,14 +37,12 @@ Creates a new scene.
 # Methods
 
 ## `string GetName()`
-**Return Type:** `string`
 
 Returns the scene name.
 
 ---
 
 ## `Scene AddEntity(Entity entity)`
-**Return Type:** `Scene`
 
 Adds an entity to the scene.
 
@@ -58,7 +55,6 @@ Adds an entity to the scene.
 ---
 
 ## `void RemoveEntity(Entity entity)`
-**Return Type:** `void`
 
 Removes an entity by instance.
 
@@ -68,7 +64,6 @@ Removes an entity by instance.
 ---
 
 ## `void RemoveEntity(string name)`
-**Return Type:** `void`
 
 Removes an entity by name.
 
@@ -81,14 +76,11 @@ Removes an entity by name.
 ---
 
 ## `void RemoveAllEntities()`
-**Return Type:** `void`
-
 Removes all entities from the scene.
 
 ---
 
 ## `void GetEntity(string name, out Entity entity)`
-**Return Type:** `void`
 
 Attempts to retrieve an entity.
 
@@ -102,12 +94,10 @@ Attempts to retrieve an entity.
 ---
 
 ## `Entity GetEntity(string name)`
-**Return Type:** `Entity`
 
 Retrieves an entity by name.
 
-**Returns**
-- The entity instance.
+**Returns:**<br> The entity instance.
 
 **Exceptions**
 - Thrown if the entity does not exist.
@@ -115,7 +105,6 @@ Retrieves an entity by name.
 ---
 
 ## `T GetComponentFromEntity<T>(string name)`
-**Return Type:** `T`
 
 Retrieves a component of type `T` from an entity.
 
@@ -128,14 +117,12 @@ Retrieves a component of type `T` from an entity.
 ---
 
 ## `void Load()`
-**Return Type:** `void`
 
 Calls `Load()` on all entities in the scene.
 
 ---
 
 ## `void Update(double deltaTime)`
-**Return Type:** `void`
 
 Updates all entities in the scene.
 
