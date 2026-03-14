@@ -11,7 +11,7 @@ Use the table below to navigate the RERL API.
 
 | Page | Description |
 |-------|-------------|
-| [RERL_Core](RERL%3A-RERL_Core) | Central rendering pipeline, G‑Buffer, batching, and frame rendering. |
+| [RERL_Core](RERL%3A-Core) | Central rendering pipeline, G‑Buffer, batching, and frame rendering. |
 | [MeshRenderer](RERL%3A-MeshRenderer) | Handles mesh buffer creation and rendering. |
 | [Shader](RERL%3A-Shader) | Manages GLSL shader programs, uniforms, and auto‑uniforms. |
 | [PostProcess](RERL%3A-PostProcess) | Manages post‑processing passes and shader uniform automation. |
