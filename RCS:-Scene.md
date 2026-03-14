@@ -38,7 +38,7 @@ Creates a new scene.
 
 ## `string GetName()`
 
-**Returns:**<br> the scene name.
+**Returns:**<br> The scene name.
 
 ---
 
@@ -48,6 +48,8 @@ Adds an entity to the scene.
 
 **Parameters**
 - `entity` — The entity to add.
+
+**Returns:**<br>The scene instance for chaining.
 
 **Exceptions**
 - Thrown if an entity with the same name already exists.
@@ -95,9 +97,7 @@ Attempts to retrieve an entity.
 
 ## `Entity GetEntity(string name)`
 
-Retrieves an entity by name.
-
-**Returns:**<br> The entity instance.
+**Returns:**<br> The entity's name.
 
 **Exceptions**
 - Thrown if the entity does not exist.
