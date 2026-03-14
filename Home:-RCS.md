@@ -1,5 +1,4 @@
-# RCS (Rocket Component System)
-Updated for v0.1.0
+# RCS (Rocket Component System) <sub><small style="color: gray">Updated for v0.1.0</small></sub>
 
 The Rocket Component System (RCS) provides scene management, entity organization, and component behavior through a flexible component‑based architecture.
 
