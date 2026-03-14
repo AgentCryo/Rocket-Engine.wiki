@@ -4,8 +4,7 @@
 A PostProcess is a shader that runs **after** the main geometry pass.  
 It takes the G‑Buffer textures (color, normal, depth) and renders a full‑screen pass using its own shader.
 
-This is how effects like bloom, color grading, outlines, and screen‑space effects are implemented —  
-but each PostProcess is its **own shader**, not an “effect.”
+This is how effects like bloom, color grading, outlines, and screen‑space effects are implemented.
 
 ---
 
