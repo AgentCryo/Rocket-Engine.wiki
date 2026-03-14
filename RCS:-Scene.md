@@ -29,7 +29,7 @@ Represents a scene containing entities and providing update/load behavior.
 
 Creates a new scene.
 
-**Parameter**
+**Parameters:**
 - `name` — The name of the scene.
 
 ---
@@ -46,12 +46,12 @@ Creates a new scene.
 
 Adds an entity to the scene.
 
-**Parameters**
+**Parameters:**
 - `entity` — The entity to add.
 
 **Returns:**<br>The scene instance for chaining.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if an entity with the same name already exists.
 
 ---
@@ -60,7 +60,7 @@ Adds an entity to the scene.
 
 Removes an entity by instance.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if the entity does not exist.
 
 ---
@@ -69,10 +69,10 @@ Removes an entity by instance.
 
 Removes an entity by name.
 
-**Parameters**
+**Parameters:**
 - `name` — The entity name.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if the entity does not exist.
 
 ---
@@ -86,11 +86,11 @@ Removes all entities from the scene.
 
 Attempts to retrieve an entity.
 
-**Parameters**
+**Parameters:**
 - `name` — The entity name.  
 - `entity` — The retrieved entity.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if the entity does not exist.
 
 ---
@@ -111,10 +111,10 @@ Attempts to retrieve an entity.
 
 Retrieves a component of type `T` from an entity.
 
-**Type Parameters**
+**Type Parameters:**
 - `T` — Component type implementing `IComponent`.
 
-**Parameters**
+**Parameters:**
 - `name` — The entity name.
 
 ---
@@ -129,5 +129,5 @@ Calls `Load()` on all entities in the scene.
 
 Updates all entities in the scene.
 
-**Parameters**
+**Parameters:**
 - `deltaTime` — Time elapsed since last update.
