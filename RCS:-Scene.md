@@ -1,4 +1,4 @@
-# Scene
+# Scene <sub>_Updated for v0.1.0_</sub>
 
 Represents a scene containing entities and providing update/load behavior.
 
