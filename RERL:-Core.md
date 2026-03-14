@@ -1,36 +1,19 @@
 # RERL_Core
 #### Updated for v0.1.0
 
-The **Rocket Engine Rendering Layer (RERL)** provides the low‑level rendering backend for Rocket Engine.  
-`RERL_Core` manages shaders, renderables, batching, G‑Buffer creation, and the main render loop.
-
----
-
-## Members
-
-| Type | Member | Description |
-|------|--------|-------------|
-| `struct Vertex` | [`Vertex`](#vertex) | A single vertex containing position, normal, and UV. |
-| `struct Mesh` | [`Mesh`](#mesh) | A mesh containing vertices and indices. |
-| `struct GBuffer` | [`GBuffer`](#gbuffer) | Deferred rendering buffer with color, normal, and depth. |
-| `Shader` | [`GetDefaultShader()`](#shader-getdefaultshader) | Returns the default shader. |
-| `void` | [`Load()`](#void-load) | Initializes OpenGL, shaders, and the G‑Buffer. |
-| `void` | [`RenderFrame(FrameEventArgs)`](#void-renderframeframeeventargs) | Renders a full frame. |
-| `void` | [`RegisterRenderable(MeshRenderer)`](#void-registerrenderablemeshrenderer) | Adds a renderable to the system. |
-| `void` | [`UnregisterRenderable(MeshRenderer)`](#void-unregisterrenderablemeshrenderer) | Removes a renderable. |
-| `void` | [`RegisterPostProcess(PostProcess)`](#void-registerpostprocesspostprocess) | Adds a post‑processing effect. |
-| `void` | [`UnregisterPostProcess(PostProcess)`](#void-unregisterpostprocesspostprocess) | Removes a post‑processing effect. |
-| `void` | [`RegisterShader(Shader)`](#void-registershadershader) | Registers a shader and auto‑uniforms. |
-| `void` | [`UnregisterShader(Shader)`](#void-unregistershadershader) | Removes a shader. |
+The core rendering system for the Rocket Engine Rendering Layer (RERL).  
+It manages shaders, renderables, batching, the G‑Buffer, post‑processing, and the main render loop.
 
 ---
 
 # Structs
 
+These structs are part of RERL_Core and do not have their own pages.
+
 ---
 
 ## Vertex
-Represents a single vertex used in mesh geometry.
+Represents a single vertex containing position, normal, and UV coordinates.
 
 ### Fields
 | Type | Name | Description |
@@ -41,22 +24,37 @@ Represents a single vertex used in mesh geometry.
 
 ### Constructor
 #### `Vertex(Vector3 position, Vector3 normal, Vector2 uv)`
-Creates a new vertex with position, normal, and UV.
+Creates a new vertex.
+
+**Parameters:**  
+- `position` — Vertex position  
+- `normal` — Vertex normal  
+- `uv` — Texture coordinates  
+
+**Returns:**  
+Nothing  
 
 ---
 
 ## Mesh
-A mesh containing vertices and indices used for rendering.
+Represents a mesh containing vertices and indices.
 
 ### Fields
 | Type | Name | Description |
 |------|------|-------------|
-| `Vertex[]` | `Vertices` | The vertex array for the mesh. |
-| `uint[]` | `Indices` | The index buffer for the mesh. |
+| `Vertex[]` | `Vertices` | The vertex array. |
+| `uint[]` | `Indices` | The index buffer. |
 
 ### Constructor
 #### `Mesh(Vertex[] vertices, uint[] indices)`
-Creates a new mesh from vertex and index arrays.
+Creates a new mesh.
+
+**Parameters:**  
+- `vertices` — Array of vertex data  
+- `indices` — Array of index values  
+
+**Returns:**  
+Nothing  
 
 ---
 
@@ -66,67 +64,174 @@ A deferred rendering buffer containing color, normal, and depth textures.
 ### Fields
 | Type | Name | Description |
 |------|------|-------------|
-| `int` | `Color` | The color texture attachment. |
-| `int` | `Normal` | The normal texture attachment. |
-| `int` | `Depth` | The depth texture attachment. |
-| `int` | `FBO` | The framebuffer object handle. |
+| `int` | `Color` | Color texture attachment. |
+| `int` | `Normal` | Normal texture attachment. |
+| `int` | `Depth` | Depth texture attachment. |
+| `int` | `FBO` | Framebuffer object handle. |
 
 ### Methods
-| Return Type | Method | Description |
+| Return Type | Member | Description |
 |-------------|--------|-------------|
-| `int` | `GetColor()` | Returns the color texture handle. |
-| `int` | `GetNormal()` | Returns the normal texture handle. |
-| `int` | `GetDepth()` | Returns the depth texture handle. |
-| `int` | `GetFBO()` | Returns the framebuffer object handle. |
-| `void` | `Clear()` | Clears all G‑Buffer attachments. |
+| `int` | `GetColor()` | Gets the color texture handle. |
+| `int` | `GetNormal()` | Gets the normal texture handle. |
+| `int` | `GetDepth()` | Gets the depth texture handle. |
+| `int` | `GetFBO()` | Gets the framebuffer handle. |
+| `void` | [`Clear()`](#void-clears) | Clears all attachments. |
 
 ### Constructor
 #### `GBuffer(Vector2i screenSize)`
-Creates a new G‑Buffer with color, normal, and depth attachments sized to the screen.
+Creates a new G‑Buffer sized to the screen.
+
+**Parameters:**  
+- `screenSize` — Width and height of the buffer  
+
+**Returns:**  
+Nothing  
+
+---
+
+# Members
+
+| Return Type | Member | Description |
+|-------------|--------|-------------|
+| `Shader` | [`GetDefaultShader()`](#shader-getdefaultshader) | Gets the default shader. |
+| `void` | [`SetCamera(Camera)`](#void-setcameracamera-camera) | Sets the active camera. |
+| `void` | [`SetGameWindow(GameWindow)`](#void-setgamewindowgamewindow-window) | Sets the game window. |
+| `void` | [`Load()`](#void-load) | Initializes the rendering system. |
+| `void` | [`RenderFrame(FrameEventArgs)`](#void-renderframeframeeventargs-args) | Renders a single frame. |
+| `void` | [`RegisterRenderable(MeshRenderer)`](#void-registerrenderablemeshrenderer-renderable) | Adds a renderable to the system. |
+| `void` | [`UnregisterRenderable(MeshRenderer)`](#void-unregisterrenderablemeshrenderer-renderable) | Removes a renderable. |
+| `void` | [`RegisterPostProcess(PostProcess)`](#void-registerpostprocesspostprocess-postprocess) | Adds a post‑processing effect. |
+| `void` | [`UnregisterPostProcess(PostProcess)`](#void-unregisterpostprocesspostprocess-postprocess) | Removes a post‑processing effect. |
+| `void` | [`RegisterShader(Shader)`](#void-registershadershader-shader) | Registers a shader. |
+| `void` | [`UnregisterShader(Shader)`](#void-unregistershadershader-shader) | Removes a shader. |
 
 ---
 
 # Methods
 
 ## `Shader GetDefaultShader()`
-Returns the default shader used by RERL.
+Gets the default shader created during initialization.
+
+**Parameters:**  
+None  
+
+**Returns:**  
+The default `Shader` instance.  
+
+---
+
+## `void SetCamera(Camera camera)`
+Sets the active camera used for rendering.
+
+**Parameters:**  
+- `camera` — The camera to use  
+
+**Returns:**  
+Nothing  
+
+---
+
+## `void SetGameWindow(GameWindow window)`
+Sets the game window used for buffer creation and swapping.
+
+**Parameters:**  
+- `window` — The OpenTK game window  
+
+**Returns:**  
+Nothing  
 
 ---
 
 ## `void Load()`
-Initializes OpenGL state, loads shaders, and creates the G‑Buffer.
+Initializes the rendering system.  
+Loads the default shader, sets up automatic uniforms, creates the G‑Buffer, and configures OpenGL state.
+
+**Parameters:**  
+None  
+
+**Returns:**  
+Nothing  
 
 ---
 
 ## `void RenderFrame(FrameEventArgs args)`
-Renders all geometry, applies post‑processing, and swaps buffers.
+Renders a single frame.
+
+Steps performed:
+1. Clears buffers  
+2. Renders all meshes grouped by shader  
+3. Applies post‑processing effects  
+4. Swaps the window buffers  
+
+**Parameters:**  
+- `args` — Frame timing information  
+
+**Returns:**  
+Nothing  
 
 ---
 
 ## `void RegisterRenderable(MeshRenderer renderable)`
-Adds a renderable to the batch rendering system.
+Adds a renderable to the rendering system and batches it by shader.
+
+**Parameters:**  
+- `renderable` — The mesh renderer to add  
+
+**Returns:**  
+Nothing  
 
 ---
 
 ## `void UnregisterRenderable(MeshRenderer renderable)`
 Removes a renderable from the system.
 
+**Parameters:**  
+- `renderable` — The mesh renderer to remove  
+
+**Returns:**  
+Nothing  
+
 ---
 
 ## `void RegisterPostProcess(PostProcess postProcess)`
-Adds a post‑processing effect.
+Adds a post‑processing effect to the pipeline.
+
+**Parameters:**  
+- `postProcess` — The effect to add  
+
+**Returns:**  
+Nothing  
 
 ---
 
 ## `void UnregisterPostProcess(PostProcess postProcess)`
 Removes a post‑processing effect.
 
+**Parameters:**  
+- `postProcess` — The effect to remove  
+
+**Returns:**  
+Nothing  
+
 ---
 
 ## `void RegisterShader(Shader shader)`
 Registers a shader and assigns automatic uniforms (`uView`, `uProjection`).
 
+**Parameters:**  
+- `shader` — The shader to register  
+
+**Returns:**  
+Nothing  
+
 ---
 
 ## `void UnregisterShader(Shader shader)`
 Removes a shader from the system.
+
+**Parameters:**  
+- `shader` — The shader to remove  
+
+**Returns:**  
+Nothing  
