@@ -38,7 +38,7 @@ Creates a new scene.
 
 ## `string GetName()`
 
-Returns the scene name.
+**Returns:**<br> the scene name.
 
 ---
 
