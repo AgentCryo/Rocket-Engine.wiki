@@ -27,7 +27,7 @@ Static class responsible for managing scenes, entities, and the active scene wit
 **Returns:**<br>
 The currently active scene.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if no active scene is set.
 
 ---
@@ -35,10 +35,10 @@ The currently active scene.
 ## `void SetActiveScene(string name)`
 Sets the active scene by name.
 
-**Parameters**
+**Parameters:**
 - `name` — The name of the scene to activate.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if the scene does not exist.
 
 ---
@@ -46,10 +46,10 @@ Sets the active scene by name.
 ## `void AddScene(Scene scene)`
 Adds a scene to the engine.
 
-**Parameters**
+**Parameters:**
 - `scene` — The scene to add.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if a scene with the same name already exists.
 
 ---
@@ -57,7 +57,7 @@ Adds a scene to the engine.
 ## `void RemoveScene(Scene scene)`
 Removes a scene by instance.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if the scene does not exist.
 
 ---
@@ -65,10 +65,10 @@ Removes a scene by instance.
 ## `void RemoveScene(string name)`
 Removes a scene by name.
 
-**Parameters**
+**Parameters:**
 - `name` — The name of the scene to remove.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if the scene does not exist.
 
 ---
@@ -76,7 +76,7 @@ Removes a scene by name.
 ## `void LoadActiveScene()`
 Calls `Load()` on the active scene.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if no active scene is set.
 
 ---
@@ -84,8 +84,8 @@ Calls `Load()` on the active scene.
 ## `void UpdateActiveScene(double deltaTime)`
 Updates the active scene.
 
-**Parameters**
+**Parameters:**
 - `deltaTime` — Time elapsed since the last update.
 
-**Exceptions**
+**Exceptions:**
 - Thrown if no active scene is set.
