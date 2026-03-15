@@ -1,5 +1,5 @@
 # CameraComponent
-#### Updated for v0.1.0
+#### Updated for v0.1.1
 
 CameraComponent is an RCS component that controls a RERL `Camera`.  
 It automatically syncs the camera’s position and rotation with the entity’s `Transform`,  
