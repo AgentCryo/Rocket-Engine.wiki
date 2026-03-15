@@ -96,4 +96,4 @@ Steps:
 ---
 
 ## `void OnAdd()`
-Called when the component is attached to an entity.
+Called when the component is attached to an entity. 
